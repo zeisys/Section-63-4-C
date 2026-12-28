@@ -1,0 +1,116 @@
+==============================================================================
+INDEPENDENT DIGITAL EVIDENCE & SECTION 63 CERTIFICATE VERIFICATION REPORT
+Audit Timestamp (UTC) : 2026-12-28 23:53:34 UTC
+Audit Timestamp (IST) : 29/12/2026 05:23:34 hrs IST
+Evidence Directory    : /Users/anoopmadhavan/Downloads/digital_evidence
+Certificates Directory: /Users/anoopmadhavan/Downloads/certificates
+==============================================================================
+
+[CHECK 1] Master Manifest SHA-256: 60992509c5e05abd8e3c8d9e5c93664f0ecfe41f5ddcff57730df1a60d9b81ed
+  -> PASS: Matches Section_63_BSA_Certificate.txt
+  -> PASS: Matches Section_63_BSA_Certificate.html
+  -> PASS: Matches CERTIFIED_HASHES.json
+
+[CHECK 2] Inventory & Unlisted/Missing File Audit (80 files on disk vs 80 in manifest)
+  -> PASS: Exact 1-to-1 file match between digital_evidence/ and manifest.
+
+[CHECK 3] Bit-for-Bit Cryptographic Hash & Certificate Cross-Check
+  -> [OK] 8D   | 77664f56de9a0c19... |        3,164 B | 20260318_5qPx_wB4OGk_Sujith Bhakthan/5qPx_wB4OGk_4 വർഷം കൊണ്ട് ഞങ്ങൾ 1 ലക്ഷം കിലോ.description
+  -> [OK] 8I   | 364ffce736506599... |   24,443,481 B | 20260318_5qPx_wB4OGk_Sujith Bhakthan/5qPx_wB4OGk_4 വർഷം കൊണ്ട് ഞങ്ങൾ 1 ലക്ഷം കിലോ.f140.m4a
+  -> [OK] 8A   | 3e9d15085689a7a5... | 2,125,464,110 B | 20260318_5qPx_wB4OGk_Sujith Bhakthan/5qPx_wB4OGk_4 വർഷം കൊണ്ട് ഞങ്ങൾ 1 ലക്ഷം കിലോ.f401.mp4
+  -> [OK] 8C   | 83222f1057376acf... |      612,998 B | 20260318_5qPx_wB4OGk_Sujith Bhakthan/5qPx_wB4OGk_4 വർഷം കൊണ്ട് ഞങ്ങൾ 1 ലക്ഷം കിലോ.info.json
+  -> [OK] 8E   | c61186a189128613... |      292,047 B | 20260318_5qPx_wB4OGk_Sujith Bhakthan/5qPx_wB4OGk_4 വർഷം കൊണ്ട് ഞങ്ങൾ 1 ലക്ഷം കിലോ.ml-orig.srt
+  -> [OK] 8G   | e3966204856f543a... |      381,701 B | 20260318_5qPx_wB4OGk_Sujith Bhakthan/5qPx_wB4OGk_4 വർഷം കൊണ്ട് ഞങ്ങൾ 1 ലക്ഷം കിലോ.ml-orig.vtt
+  -> [OK] 8F   | c61186a189128613... |      292,047 B | 20260318_5qPx_wB4OGk_Sujith Bhakthan/5qPx_wB4OGk_4 വർഷം കൊണ്ട് ഞങ്ങൾ 1 ലക്ഷം കിലോ.ml.srt
+  -> [OK] 8H   | e3966204856f543a... |      381,701 B | 20260318_5qPx_wB4OGk_Sujith Bhakthan/5qPx_wB4OGk_4 വർഷം കൊണ്ട് ഞങ്ങൾ 1 ലക്ഷം കിലോ.ml.vtt
+  -> [OK] 8B   | 00f566a9f04fcc02... | 2,150,188,184 B | 20260318_5qPx_wB4OGk_Sujith Bhakthan/5qPx_wB4OGk_4 വർഷം കൊണ്ട് ഞങ്ങൾ 1 ലക്ഷം കിലോ.mp4
+  -> [OK] 8J   | ed8252362b71c98c... |      124,830 B | 20260318_5qPx_wB4OGk_Sujith Bhakthan/5qPx_wB4OGk_4 വർഷം കൊണ്ട് ഞങ്ങൾ 1 ലക്ഷം കിലോ.webp
+  -> [OK] 3D   | 499535bca4ff01d2... |          666 B | 20260424_iUszC7WwvMc_Ranjini Haridas/iUszC7WwvMc_Rooted Episode 2  ｜ Ranjini Haridas & Abhijith Karma ｜ What If Medicine Isn’t .description
+  -> [OK] 3I   | e01f79fd48072b79... |   69,128,651 B | 20260424_iUszC7WwvMc_Ranjini Haridas/iUszC7WwvMc_Rooted Episode 2  ｜ Ranjini Haridas & Abhijith Karma ｜ What If Medicine Isn’t .f140.m4a
+  -> [OK] 3A   | 43a3f015a9078387... |  939,551,165 B | 20260424_iUszC7WwvMc_Ranjini Haridas/iUszC7WwvMc_Rooted Episode 2  ｜ Ranjini Haridas & Abhijith Karma ｜ What If Medicine Isn’t .f401.mp4
+  -> [OK] 3C   | 1191accb9170796a... |      622,762 B | 20260424_iUszC7WwvMc_Ranjini Haridas/iUszC7WwvMc_Rooted Episode 2  ｜ Ranjini Haridas & Abhijith Karma ｜ What If Medicine Isn’t .info.json
+  -> [OK] 3E   | 8e491cecd1b1cbc3... |      780,616 B | 20260424_iUszC7WwvMc_Ranjini Haridas/iUszC7WwvMc_Rooted Episode 2  ｜ Ranjini Haridas & Abhijith Karma ｜ What If Medicine Isn’t .ml-orig.srt
+  -> [OK] 3G   | d09ade85372516d3... |    1,019,345 B | 20260424_iUszC7WwvMc_Ranjini Haridas/iUszC7WwvMc_Rooted Episode 2  ｜ Ranjini Haridas & Abhijith Karma ｜ What If Medicine Isn’t .ml-orig.vtt
+  -> [OK] 3F   | 8e491cecd1b1cbc3... |      780,616 B | 20260424_iUszC7WwvMc_Ranjini Haridas/iUszC7WwvMc_Rooted Episode 2  ｜ Ranjini Haridas & Abhijith Karma ｜ What If Medicine Isn’t .ml.srt
+  -> [OK] 3H   | d09ade85372516d3... |    1,019,345 B | 20260424_iUszC7WwvMc_Ranjini Haridas/iUszC7WwvMc_Rooted Episode 2  ｜ Ranjini Haridas & Abhijith Karma ｜ What If Medicine Isn’t .ml.vtt
+  -> [OK] 3B   | 3c4bed6b079d15bf... | 1,009,257,393 B | 20260424_iUszC7WwvMc_Ranjini Haridas/iUszC7WwvMc_Rooted Episode 2  ｜ Ranjini Haridas & Abhijith Karma ｜ What If Medicine Isn’t .mp4
+  -> [OK] 3J   | c2884f7d1e337438... |       73,052 B | 20260424_iUszC7WwvMc_Ranjini Haridas/iUszC7WwvMc_Rooted Episode 2  ｜ Ranjini Haridas & Abhijith Karma ｜ What If Medicine Isn’t .webp
+  -> [OK] 1D   | fcb92e6b3e93a343... |          456 B | 20260706_B7fFjzV6cso_sreemoolavasam/B7fFjzV6cso_Mr. Govind Padmasoorya (GP) & Wife Gopika Anil at Sreemoolavasam Wellness Retrea.description
+  -> [OK] 1E   | b43084d526e9669c... |       12,660 B | 20260706_B7fFjzV6cso_sreemoolavasam/B7fFjzV6cso_Mr. Govind Padmasoorya (GP) & Wife Gopika Anil at Sreemoolavasam Wellness Retrea.en-orig.srt
+  -> [OK] 1G   | aac904074809d5da... |       23,027 B | 20260706_B7fFjzV6cso_sreemoolavasam/B7fFjzV6cso_Mr. Govind Padmasoorya (GP) & Wife Gopika Anil at Sreemoolavasam Wellness Retrea.en-orig.vtt
+  -> [OK] 1F   | b43084d526e9669c... |       12,660 B | 20260706_B7fFjzV6cso_sreemoolavasam/B7fFjzV6cso_Mr. Govind Padmasoorya (GP) & Wife Gopika Anil at Sreemoolavasam Wellness Retrea.en.srt
+  -> [OK] 1H   | aac904074809d5da... |       23,027 B | 20260706_B7fFjzV6cso_sreemoolavasam/B7fFjzV6cso_Mr. Govind Padmasoorya (GP) & Wife Gopika Anil at Sreemoolavasam Wellness Retrea.en.vtt
+  -> [OK] 1I   | 4acf5ef2e39ccfb4... |    2,957,885 B | 20260706_B7fFjzV6cso_sreemoolavasam/B7fFjzV6cso_Mr. Govind Padmasoorya (GP) & Wife Gopika Anil at Sreemoolavasam Wellness Retrea.f140.m4a
+  -> [OK] 1A   | ca5a6a33cb6277d5... |    7,166,626 B | 20260706_B7fFjzV6cso_sreemoolavasam/B7fFjzV6cso_Mr. Govind Padmasoorya (GP) & Wife Gopika Anil at Sreemoolavasam Wellness Retrea.f397.mp4
+  -> [OK] 1C   | 9992dabf65bd5e29... |      585,840 B | 20260706_B7fFjzV6cso_sreemoolavasam/B7fFjzV6cso_Mr. Govind Padmasoorya (GP) & Wife Gopika Anil at Sreemoolavasam Wellness Retrea.info.json
+  -> [OK] 1B   | 0b6acbb38ab5558b... |   10,149,660 B | 20260706_B7fFjzV6cso_sreemoolavasam/B7fFjzV6cso_Mr. Govind Padmasoorya (GP) & Wife Gopika Anil at Sreemoolavasam Wellness Retrea.mp4
+  -> [OK] 1J   | 7781a25f7c1d3f69... |       27,548 B | 20260706_B7fFjzV6cso_sreemoolavasam/B7fFjzV6cso_Mr. Govind Padmasoorya (GP) & Wife Gopika Anil at Sreemoolavasam Wellness Retrea.webp
+  -> [OK] 5D   | d544b7a7d999c9bc... |          830 B | 20260715_sAR6KJrYgTk_sreemoolavasam/sAR6KJrYgTk_A Forgotten Legacy Restored ｜ Heritage Ayurveda Wellness at Sreemoolavasam, Kera.description
+  -> [OK] 5E   | aef3575c4e2e9ed9... |      759,457 B | 20260715_sAR6KJrYgTk_sreemoolavasam/sAR6KJrYgTk_A Forgotten Legacy Restored ｜ Heritage Ayurveda Wellness at Sreemoolavasam, Kera.f140.m4a
+  -> [OK] 5A   | 50b2bb88fcc5280f... |    1,536,535 B | 20260715_sAR6KJrYgTk_sreemoolavasam/sAR6KJrYgTk_A Forgotten Legacy Restored ｜ Heritage Ayurveda Wellness at Sreemoolavasam, Kera.f787.mp4
+  -> [OK] 5C   | 364d33c9001f8966... |       80,167 B | 20260715_sAR6KJrYgTk_sreemoolavasam/sAR6KJrYgTk_A Forgotten Legacy Restored ｜ Heritage Ayurveda Wellness at Sreemoolavasam, Kera.info.json
+  -> [OK] 5B   | 6c4e535489ba4347... |    2,312,077 B | 20260715_sAR6KJrYgTk_sreemoolavasam/sAR6KJrYgTk_A Forgotten Legacy Restored ｜ Heritage Ayurveda Wellness at Sreemoolavasam, Kera.mp4
+  -> [OK] 5F   | 1978a902b709ac0a... |       28,276 B | 20260715_sAR6KJrYgTk_sreemoolavasam/sAR6KJrYgTk_A Forgotten Legacy Restored ｜ Heritage Ayurveda Wellness at Sreemoolavasam, Kera.webp
+  -> [OK] 2C   | e1825099d1521453... |          700 B | 20260725_78ljxe487Pc_Dr Abhijith Karma/78ljxe487Pc_ശ്രീമൂലവാസം ആളുകളുടെ Transform നെ എ.description
+  -> [OK] 2D   | 88f609ff8f5c9902... |        8,384 B | 20260725_78ljxe487Pc_Dr Abhijith Karma/78ljxe487Pc_ശ്രീമൂലവാസം ആളുകളുടെ Transform നെ എ.en-US-orig.srt
+  -> [OK] 2H   | df5f93d3b0f3a451... |       16,143 B | 20260725_78ljxe487Pc_Dr Abhijith Karma/78ljxe487Pc_ശ്രീമൂലവാസം ആളുകളുടെ Transform നെ എ.en-US-orig.vtt
+  -> [OK] 2E   | 88f609ff8f5c9902... |        8,384 B | 20260725_78ljxe487Pc_Dr Abhijith Karma/78ljxe487Pc_ശ്രീമൂലവാസം ആളുകളുടെ Transform നെ എ.en-US.srt
+  -> [OK] 2I   | df5f93d3b0f3a451... |       16,143 B | 20260725_78ljxe487Pc_Dr Abhijith Karma/78ljxe487Pc_ശ്രീമൂലവാസം ആളുകളുടെ Transform നെ എ.en-US.vtt
+  -> [OK] 2A   | 20b4f942d799d83d... |   68,876,500 B | 20260725_78ljxe487Pc_Dr Abhijith Karma/78ljxe487Pc_ശ്രീമൂലവാസം ആളുകളുടെ Transform നെ എ.f616.mp4
+  -> [OK] 2B   | d16399cc6d11fd26... |    1,131,814 B | 20260725_78ljxe487Pc_Dr Abhijith Karma/78ljxe487Pc_ശ്രീമൂലവാസം ആളുകളുടെ Transform നെ എ.info.json
+  -> [OK] 2F   | 8a6893d845d4ea39... |       21,880 B | 20260725_78ljxe487Pc_Dr Abhijith Karma/78ljxe487Pc_ശ്രീമൂലവാസം ആളുകളുടെ Transform നെ എ.ml-orig.srt
+  -> [OK] 2J   | 09996a7caebe6e8c... |       28,730 B | 20260725_78ljxe487Pc_Dr Abhijith Karma/78ljxe487Pc_ശ്രീമൂലവാസം ആളുകളുടെ Transform നെ എ.ml-orig.vtt
+  -> [OK] 2G   | 8a6893d845d4ea39... |       21,880 B | 20260725_78ljxe487Pc_Dr Abhijith Karma/78ljxe487Pc_ശ്രീമൂലവാസം ആളുകളുടെ Transform നെ എ.ml.srt
+  -> [OK] 2K   | 09996a7caebe6e8c... |       28,730 B | 20260725_78ljxe487Pc_Dr Abhijith Karma/78ljxe487Pc_ശ്രീമൂലവാസം ആളുകളുടെ Transform നെ എ.ml.vtt
+  -> [OK] 2L   | b1c43769591db797... |       64,912 B | 20260725_78ljxe487Pc_Dr Abhijith Karma/78ljxe487Pc_ശ്രീമൂലവാസം ആളുകളുടെ Transform നെ എ.webp
+  -> [OK] 6D   | 6aa5eb0532a3b286... |          593 B | 20261001_UCyP7mJHMGQ_sreemoolavasam/UCyP7mJHMGQ_A conversation where heritage, wisdom and wellness come together..description
+  -> [OK] 6I   | 9b58f795359f66d2... |    1,444,544 B | 20261001_UCyP7mJHMGQ_sreemoolavasam/UCyP7mJHMGQ_A conversation where heritage, wisdom and wellness come together..f140.m4a
+  -> [OK] 6A   | ccb1d485d945dac2... |  101,310,022 B | 20261001_UCyP7mJHMGQ_sreemoolavasam/UCyP7mJHMGQ_A conversation where heritage, wisdom and wellness come together..f401.mp4
+  -> [OK] 6C   | fbe99ae17b9723a8... |      598,314 B | 20261001_UCyP7mJHMGQ_sreemoolavasam/UCyP7mJHMGQ_A conversation where heritage, wisdom and wellness come together..info.json
+  -> [OK] 6E   | 0b4573f501f97b2a... |       14,346 B | 20261001_UCyP7mJHMGQ_sreemoolavasam/UCyP7mJHMGQ_A conversation where heritage, wisdom and wellness come together..ml-orig.srt
+  -> [OK] 6G   | 2f2c2c33b9157dd4... |       18,885 B | 20261001_UCyP7mJHMGQ_sreemoolavasam/UCyP7mJHMGQ_A conversation where heritage, wisdom and wellness come together..ml-orig.vtt
+  -> [OK] 6F   | 0b4573f501f97b2a... |       14,346 B | 20261001_UCyP7mJHMGQ_sreemoolavasam/UCyP7mJHMGQ_A conversation where heritage, wisdom and wellness come together..ml.srt
+  -> [OK] 6H   | 2f2c2c33b9157dd4... |       18,885 B | 20261001_UCyP7mJHMGQ_sreemoolavasam/UCyP7mJHMGQ_A conversation where heritage, wisdom and wellness come together..ml.vtt
+  -> [OK] 6B   | 9c5f0991a9da829f... |  102,770,711 B | 20261001_UCyP7mJHMGQ_sreemoolavasam/UCyP7mJHMGQ_A conversation where heritage, wisdom and wellness come together..mp4
+  -> [OK] 6J   | d2037de109f2e77b... |       42,010 B | 20261001_UCyP7mJHMGQ_sreemoolavasam/UCyP7mJHMGQ_A conversation where heritage, wisdom and wellness come together..webp
+  -> [OK] 4D   | adc01cdcc4047af2... |          601 B | 20261001_kkdjDGOC2QE_sreemoolavasam/kkdjDGOC2QE_Where heritage finds a new expression in wellness..description
+  -> [OK] 4I   | 039e64cc86286876... |    1,419,384 B | 20261001_kkdjDGOC2QE_sreemoolavasam/kkdjDGOC2QE_Where heritage finds a new expression in wellness..f140.m4a
+  -> [OK] 4A   | cb5170f61e792c12... |   82,424,798 B | 20261001_kkdjDGOC2QE_sreemoolavasam/kkdjDGOC2QE_Where heritage finds a new expression in wellness..f401.mp4
+  -> [OK] 4C   | 508a7e0d9bfe7080... |      609,451 B | 20261001_kkdjDGOC2QE_sreemoolavasam/kkdjDGOC2QE_Where heritage finds a new expression in wellness..info.json
+  -> [OK] 4E   | 0a55220291d8791c... |       12,746 B | 20261001_kkdjDGOC2QE_sreemoolavasam/kkdjDGOC2QE_Where heritage finds a new expression in wellness..ml-orig.srt
+  -> [OK] 4G   | 8a97da60057d1760... |       17,118 B | 20261001_kkdjDGOC2QE_sreemoolavasam/kkdjDGOC2QE_Where heritage finds a new expression in wellness..ml-orig.vtt
+  -> [OK] 4F   | 0a55220291d8791c... |       12,746 B | 20261001_kkdjDGOC2QE_sreemoolavasam/kkdjDGOC2QE_Where heritage finds a new expression in wellness..ml.srt
+  -> [OK] 4H   | 8a97da60057d1760... |       17,118 B | 20261001_kkdjDGOC2QE_sreemoolavasam/kkdjDGOC2QE_Where heritage finds a new expression in wellness..ml.vtt
+  -> [OK] 4B   | 47cf5fa20e393bc2... |   83,860,055 B | 20261001_kkdjDGOC2QE_sreemoolavasam/kkdjDGOC2QE_Where heritage finds a new expression in wellness..mp4
+  -> [OK] 4J   | 2dfb873ac91b4a2d... |       29,136 B | 20261001_kkdjDGOC2QE_sreemoolavasam/kkdjDGOC2QE_Where heritage finds a new expression in wellness..webp
+  -> [OK] 7D   | ba0789cf8d547b0f... |        1,150 B | 20261221_ACLJqqbSFfw_Originals/ACLJqqbSFfw_താരൻ പൂർണ്ണമായി മാറ്റാൻ കഴിയ.description
+  -> [OK] 7I   | 447b129b8572c7b7... |   48,879,350 B | 20261221_ACLJqqbSFfw_Originals/ACLJqqbSFfw_താരൻ പൂർണ്ണമായി മാറ്റാൻ കഴിയ.f140.m4a
+  -> [OK] 7A   | 583e329b1a891283... | 1,362,038,410 B | 20261221_ACLJqqbSFfw_Originals/ACLJqqbSFfw_താരൻ പൂർണ്ണമായി മാറ്റാൻ കഴിയ.f401.mp4
+  -> [OK] 7C   | bd102e8bb26b3dea... |      632,938 B | 20261221_ACLJqqbSFfw_Originals/ACLJqqbSFfw_താരൻ പൂർണ്ണമായി മാറ്റാൻ കഴിയ.info.json
+  -> [OK] 7E   | dd1fd1a1889afb23... |      632,656 B | 20261221_ACLJqqbSFfw_Originals/ACLJqqbSFfw_താരൻ പൂർണ്ണമായി മാറ്റാൻ കഴിയ.ml-orig.srt
+  -> [OK] 7G   | 17c402af2706bbc7... |      822,629 B | 20261221_ACLJqqbSFfw_Originals/ACLJqqbSFfw_താരൻ പൂർണ്ണമായി മാറ്റാൻ കഴിയ.ml-orig.vtt
+  -> [OK] 7F   | dd1fd1a1889afb23... |      632,656 B | 20261221_ACLJqqbSFfw_Originals/ACLJqqbSFfw_താരൻ പൂർണ്ണമായി മാറ്റാൻ കഴിയ.ml.srt
+  -> [OK] 7H   | 17c402af2706bbc7... |      822,629 B | 20261221_ACLJqqbSFfw_Originals/ACLJqqbSFfw_താരൻ പൂർണ്ണമായി മാറ്റാൻ കഴിയ.ml.vtt
+  -> [OK] 7B   | 835db38123b044d6... | 1,411,954,443 B | 20261221_ACLJqqbSFfw_Originals/ACLJqqbSFfw_താരൻ പൂർണ്ണമായി മാറ്റാൻ കഴിയ.mp4
+  -> [OK] 7J   | c9bfc6a0c0cc81d1... |      108,586 B | 20261221_ACLJqqbSFfw_Originals/ACLJqqbSFfw_താരൻ പൂർണ്ണമായി മാറ്റാൻ കഴിയ.webp
+  -> [OK] 9A   | 1a43705caabbabfc... |      435,671 B | download_session.log
+  -> [OK] 9B   | afd76a140a31a305... |          352 B | urls.txt
+  Summary: 80/80 files bit-verified and confirmed in certificates.
+
+[CHECK 4] Target Video Exhibit Completeness (All 8 YouTube IDs)
+  -> [OK] Video B7fFjzV6cso: .mp4 + .info.json present and certified
+  -> [OK] Video 78ljxe487Pc: .mp4 + .info.json present and certified
+  -> [OK] Video iUszC7WwvMc: .mp4 + .info.json present and certified
+  -> [OK] Video kkdjDGOC2QE: .mp4 + .info.json present and certified
+  -> [OK] Video sAR6KJrYgTk: .mp4 + .info.json present and certified
+  -> [OK] Video UCyP7mJHMGQ: .mp4 + .info.json present and certified
+  -> [OK] Video ACLJqqbSFfw: .mp4 + .info.json present and certified
+  -> [OK] Video 5qPx_wB4OGk: .mp4 + .info.json present and certified
+
+[CHECK 5] Read-Only Write-Protection Audit
+  -> PASS: All files in digital_evidence/ are locked read-only.
+
+==============================================================================
+FINAL VERDICT: PASSED — ALL 80 DIGITAL EVIDENCE FILES ARE INTACT &
+               ACCURATELY CERTIFIED IN ./certificates/Section_63_BSA_Certificate.*
+==============================================================================

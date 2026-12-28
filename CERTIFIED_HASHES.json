@@ -1,0 +1,658 @@
+{
+  "generated_utc": "2026-12-28 23:52:44 UTC",
+  "capture_utc": "2026-12-28 20:16:35 UTC",
+  "master_manifest_sha256": "60992509c5e05abd8e3c8d9e5c93664f0ecfe41f5ddcff57730df1a60d9b81ed",
+  "total_certified_files": 80,
+  "video_ids_certified": [
+    "B7fFjzV6cso",
+    "78ljxe487Pc",
+    "iUszC7WwvMc",
+    "kkdjDGOC2QE",
+    "sAR6KJrYgTk",
+    "UCyP7mJHMGQ",
+    "ACLJqqbSFfw",
+    "5qPx_wB4OGk"
+  ],
+  "exhibits": [
+    {
+      "exhibit_no": "1A",
+      "video_id": "B7fFjzV6cso",
+      "group_label": "GP & Gopika Anil Official Testimonial (sreemoolavasam)",
+      "hash": "ca5a6a33cb6277d57aaff7ebd938c3580a6a40eb626a0638c7aa217b3256ed87",
+      "rel_path": "20260706_B7fFjzV6cso_sreemoolavasam/B7fFjzV6cso_Mr. Govind Padmasoorya (GP) & Wife Gopika Anil at Sreemoolavasam Wellness Retrea.f397.mp4",
+      "size_bytes": 7166626
+    },
+    {
+      "exhibit_no": "1B",
+      "video_id": "B7fFjzV6cso",
+      "group_label": "GP & Gopika Anil Official Testimonial (sreemoolavasam)",
+      "hash": "0b6acbb38ab5558b8bce7c9bc1e45e6ea5cc260ed420562e21838b490ba85165",
+      "rel_path": "20260706_B7fFjzV6cso_sreemoolavasam/B7fFjzV6cso_Mr. Govind Padmasoorya (GP) & Wife Gopika Anil at Sreemoolavasam Wellness Retrea.mp4",
+      "size_bytes": 10149660
+    },
+    {
+      "exhibit_no": "1C",
+      "video_id": "B7fFjzV6cso",
+      "group_label": "GP & Gopika Anil Official Testimonial (sreemoolavasam)",
+      "hash": "9992dabf65bd5e29ee13e38250d8d67a9c902b304ea7a81e53bb5bef087d9fd4",
+      "rel_path": "20260706_B7fFjzV6cso_sreemoolavasam/B7fFjzV6cso_Mr. Govind Padmasoorya (GP) & Wife Gopika Anil at Sreemoolavasam Wellness Retrea.info.json",
+      "size_bytes": 585840
+    },
+    {
+      "exhibit_no": "1D",
+      "video_id": "B7fFjzV6cso",
+      "group_label": "GP & Gopika Anil Official Testimonial (sreemoolavasam)",
+      "hash": "fcb92e6b3e93a343ed1aa2d2b794a3108702091bc7e556dd8cf79aacadb7c8a2",
+      "rel_path": "20260706_B7fFjzV6cso_sreemoolavasam/B7fFjzV6cso_Mr. Govind Padmasoorya (GP) & Wife Gopika Anil at Sreemoolavasam Wellness Retrea.description",
+      "size_bytes": 456
+    },
+    {
+      "exhibit_no": "1E",
+      "video_id": "B7fFjzV6cso",
+      "group_label": "GP & Gopika Anil Official Testimonial (sreemoolavasam)",
+      "hash": "b43084d526e9669ccb115ae89cd35446456613d2a133daa1d8d295b5a3224443",
+      "rel_path": "20260706_B7fFjzV6cso_sreemoolavasam/B7fFjzV6cso_Mr. Govind Padmasoorya (GP) & Wife Gopika Anil at Sreemoolavasam Wellness Retrea.en-orig.srt",
+      "size_bytes": 12660
+    },
+    {
+      "exhibit_no": "1F",
+      "video_id": "B7fFjzV6cso",
+      "group_label": "GP & Gopika Anil Official Testimonial (sreemoolavasam)",
+      "hash": "b43084d526e9669ccb115ae89cd35446456613d2a133daa1d8d295b5a3224443",
+      "rel_path": "20260706_B7fFjzV6cso_sreemoolavasam/B7fFjzV6cso_Mr. Govind Padmasoorya (GP) & Wife Gopika Anil at Sreemoolavasam Wellness Retrea.en.srt",
+      "size_bytes": 12660
+    },
+    {
+      "exhibit_no": "1G",
+      "video_id": "B7fFjzV6cso",
+      "group_label": "GP & Gopika Anil Official Testimonial (sreemoolavasam)",
+      "hash": "aac904074809d5da931f8de3027ba4bf1805ac8e0cb946d388ab9937ce4d72a9",
+      "rel_path": "20260706_B7fFjzV6cso_sreemoolavasam/B7fFjzV6cso_Mr. Govind Padmasoorya (GP) & Wife Gopika Anil at Sreemoolavasam Wellness Retrea.en-orig.vtt",
+      "size_bytes": 23027
+    },
+    {
+      "exhibit_no": "1H",
+      "video_id": "B7fFjzV6cso",
+      "group_label": "GP & Gopika Anil Official Testimonial (sreemoolavasam)",
+      "hash": "aac904074809d5da931f8de3027ba4bf1805ac8e0cb946d388ab9937ce4d72a9",
+      "rel_path": "20260706_B7fFjzV6cso_sreemoolavasam/B7fFjzV6cso_Mr. Govind Padmasoorya (GP) & Wife Gopika Anil at Sreemoolavasam Wellness Retrea.en.vtt",
+      "size_bytes": 23027
+    },
+    {
+      "exhibit_no": "1I",
+      "video_id": "B7fFjzV6cso",
+      "group_label": "GP & Gopika Anil Official Testimonial (sreemoolavasam)",
+      "hash": "4acf5ef2e39ccfb42f2d0785c0d96388c52b546dc9d415b1610a2e1e6944c482",
+      "rel_path": "20260706_B7fFjzV6cso_sreemoolavasam/B7fFjzV6cso_Mr. Govind Padmasoorya (GP) & Wife Gopika Anil at Sreemoolavasam Wellness Retrea.f140.m4a",
+      "size_bytes": 2957885
+    },
+    {
+      "exhibit_no": "1J",
+      "video_id": "B7fFjzV6cso",
+      "group_label": "GP & Gopika Anil Official Testimonial (sreemoolavasam)",
+      "hash": "7781a25f7c1d3f694f2faa28529c016aaca6536e7a76083ea2b3aa84508e7e3c",
+      "rel_path": "20260706_B7fFjzV6cso_sreemoolavasam/B7fFjzV6cso_Mr. Govind Padmasoorya (GP) & Wife Gopika Anil at Sreemoolavasam Wellness Retrea.webp",
+      "size_bytes": 27548
+    },
+    {
+      "exhibit_no": "2A",
+      "video_id": "78ljxe487Pc",
+      "group_label": "Dr. Abhijith Karma First-Party Clip (Dr Abhijith Karma)",
+      "hash": "20b4f942d799d83d994aef81a0049f0f75d22c6a290925816e853bc4ffc73aa1",
+      "rel_path": "20260725_78ljxe487Pc_Dr Abhijith Karma/78ljxe487Pc_\u0d36\u0d4d\u0d30\u0d40\u0d2e\u0d42\u0d32\u0d35\u0d3e\u0d38\u0d02 \u0d06\u0d33\u0d41\u0d15\u0d33\u0d41\u0d1f\u0d46 Transform \u0d28\u0d46 \u0d0e.f616.mp4",
+      "size_bytes": 68876500
+    },
+    {
+      "exhibit_no": "2B",
+      "video_id": "78ljxe487Pc",
+      "group_label": "Dr. Abhijith Karma First-Party Clip (Dr Abhijith Karma)",
+      "hash": "d16399cc6d11fd26e1582d0318fc6d9f95c3265c9e23678b76d51c39b575105f",
+      "rel_path": "20260725_78ljxe487Pc_Dr Abhijith Karma/78ljxe487Pc_\u0d36\u0d4d\u0d30\u0d40\u0d2e\u0d42\u0d32\u0d35\u0d3e\u0d38\u0d02 \u0d06\u0d33\u0d41\u0d15\u0d33\u0d41\u0d1f\u0d46 Transform \u0d28\u0d46 \u0d0e.info.json",
+      "size_bytes": 1131814
+    },
+    {
+      "exhibit_no": "2C",
+      "video_id": "78ljxe487Pc",
+      "group_label": "Dr. Abhijith Karma First-Party Clip (Dr Abhijith Karma)",
+      "hash": "e1825099d1521453d3f338c0da88647c7900583b5b18e252958d3970a2b7330c",
+      "rel_path": "20260725_78ljxe487Pc_Dr Abhijith Karma/78ljxe487Pc_\u0d36\u0d4d\u0d30\u0d40\u0d2e\u0d42\u0d32\u0d35\u0d3e\u0d38\u0d02 \u0d06\u0d33\u0d41\u0d15\u0d33\u0d41\u0d1f\u0d46 Transform \u0d28\u0d46 \u0d0e.description",
+      "size_bytes": 700
+    },
+    {
+      "exhibit_no": "2D",
+      "video_id": "78ljxe487Pc",
+      "group_label": "Dr. Abhijith Karma First-Party Clip (Dr Abhijith Karma)",
+      "hash": "88f609ff8f5c99022223421ccfc6fa04ec5bbe018c22222887093da6c8852040",
+      "rel_path": "20260725_78ljxe487Pc_Dr Abhijith Karma/78ljxe487Pc_\u0d36\u0d4d\u0d30\u0d40\u0d2e\u0d42\u0d32\u0d35\u0d3e\u0d38\u0d02 \u0d06\u0d33\u0d41\u0d15\u0d33\u0d41\u0d1f\u0d46 Transform \u0d28\u0d46 \u0d0e.en-US-orig.srt",
+      "size_bytes": 8384
+    },
+    {
+      "exhibit_no": "2E",
+      "video_id": "78ljxe487Pc",
+      "group_label": "Dr. Abhijith Karma First-Party Clip (Dr Abhijith Karma)",
+      "hash": "88f609ff8f5c99022223421ccfc6fa04ec5bbe018c22222887093da6c8852040",
+      "rel_path": "20260725_78ljxe487Pc_Dr Abhijith Karma/78ljxe487Pc_\u0d36\u0d4d\u0d30\u0d40\u0d2e\u0d42\u0d32\u0d35\u0d3e\u0d38\u0d02 \u0d06\u0d33\u0d41\u0d15\u0d33\u0d41\u0d1f\u0d46 Transform \u0d28\u0d46 \u0d0e.en-US.srt",
+      "size_bytes": 8384
+    },
+    {
+      "exhibit_no": "2F",
+      "video_id": "78ljxe487Pc",
+      "group_label": "Dr. Abhijith Karma First-Party Clip (Dr Abhijith Karma)",
+      "hash": "8a6893d845d4ea391d0f21adeffd0f3ad2cbeed230c913b8d9a791ea0b8a3e41",
+      "rel_path": "20260725_78ljxe487Pc_Dr Abhijith Karma/78ljxe487Pc_\u0d36\u0d4d\u0d30\u0d40\u0d2e\u0d42\u0d32\u0d35\u0d3e\u0d38\u0d02 \u0d06\u0d33\u0d41\u0d15\u0d33\u0d41\u0d1f\u0d46 Transform \u0d28\u0d46 \u0d0e.ml-orig.srt",
+      "size_bytes": 21880
+    },
+    {
+      "exhibit_no": "2G",
+      "video_id": "78ljxe487Pc",
+      "group_label": "Dr. Abhijith Karma First-Party Clip (Dr Abhijith Karma)",
+      "hash": "8a6893d845d4ea391d0f21adeffd0f3ad2cbeed230c913b8d9a791ea0b8a3e41",
+      "rel_path": "20260725_78ljxe487Pc_Dr Abhijith Karma/78ljxe487Pc_\u0d36\u0d4d\u0d30\u0d40\u0d2e\u0d42\u0d32\u0d35\u0d3e\u0d38\u0d02 \u0d06\u0d33\u0d41\u0d15\u0d33\u0d41\u0d1f\u0d46 Transform \u0d28\u0d46 \u0d0e.ml.srt",
+      "size_bytes": 21880
+    },
+    {
+      "exhibit_no": "2H",
+      "video_id": "78ljxe487Pc",
+      "group_label": "Dr. Abhijith Karma First-Party Clip (Dr Abhijith Karma)",
+      "hash": "df5f93d3b0f3a451d9ee22520f604abb1b803e96d683de4b51366615eb1fa188",
+      "rel_path": "20260725_78ljxe487Pc_Dr Abhijith Karma/78ljxe487Pc_\u0d36\u0d4d\u0d30\u0d40\u0d2e\u0d42\u0d32\u0d35\u0d3e\u0d38\u0d02 \u0d06\u0d33\u0d41\u0d15\u0d33\u0d41\u0d1f\u0d46 Transform \u0d28\u0d46 \u0d0e.en-US-orig.vtt",
+      "size_bytes": 16143
+    },
+    {
+      "exhibit_no": "2I",
+      "video_id": "78ljxe487Pc",
+      "group_label": "Dr. Abhijith Karma First-Party Clip (Dr Abhijith Karma)",
+      "hash": "df5f93d3b0f3a451d9ee22520f604abb1b803e96d683de4b51366615eb1fa188",
+      "rel_path": "20260725_78ljxe487Pc_Dr Abhijith Karma/78ljxe487Pc_\u0d36\u0d4d\u0d30\u0d40\u0d2e\u0d42\u0d32\u0d35\u0d3e\u0d38\u0d02 \u0d06\u0d33\u0d41\u0d15\u0d33\u0d41\u0d1f\u0d46 Transform \u0d28\u0d46 \u0d0e.en-US.vtt",
+      "size_bytes": 16143
+    },
+    {
+      "exhibit_no": "2J",
+      "video_id": "78ljxe487Pc",
+      "group_label": "Dr. Abhijith Karma First-Party Clip (Dr Abhijith Karma)",
+      "hash": "09996a7caebe6e8c308ad539a8ad7bf41fd43aab2d9de328a8cfacd093b83bf3",
+      "rel_path": "20260725_78ljxe487Pc_Dr Abhijith Karma/78ljxe487Pc_\u0d36\u0d4d\u0d30\u0d40\u0d2e\u0d42\u0d32\u0d35\u0d3e\u0d38\u0d02 \u0d06\u0d33\u0d41\u0d15\u0d33\u0d41\u0d1f\u0d46 Transform \u0d28\u0d46 \u0d0e.ml-orig.vtt",
+      "size_bytes": 28730
+    },
+    {
+      "exhibit_no": "2K",
+      "video_id": "78ljxe487Pc",
+      "group_label": "Dr. Abhijith Karma First-Party Clip (Dr Abhijith Karma)",
+      "hash": "09996a7caebe6e8c308ad539a8ad7bf41fd43aab2d9de328a8cfacd093b83bf3",
+      "rel_path": "20260725_78ljxe487Pc_Dr Abhijith Karma/78ljxe487Pc_\u0d36\u0d4d\u0d30\u0d40\u0d2e\u0d42\u0d32\u0d35\u0d3e\u0d38\u0d02 \u0d06\u0d33\u0d41\u0d15\u0d33\u0d41\u0d1f\u0d46 Transform \u0d28\u0d46 \u0d0e.ml.vtt",
+      "size_bytes": 28730
+    },
+    {
+      "exhibit_no": "2L",
+      "video_id": "78ljxe487Pc",
+      "group_label": "Dr. Abhijith Karma First-Party Clip (Dr Abhijith Karma)",
+      "hash": "b1c43769591db797cf742b39db1d734a233b92146d68c96d5bf97222a8912183",
+      "rel_path": "20260725_78ljxe487Pc_Dr Abhijith Karma/78ljxe487Pc_\u0d36\u0d4d\u0d30\u0d40\u0d2e\u0d42\u0d32\u0d35\u0d3e\u0d38\u0d02 \u0d06\u0d33\u0d41\u0d15\u0d33\u0d41\u0d1f\u0d46 Transform \u0d28\u0d46 \u0d0e.webp",
+      "size_bytes": 64912
+    },
+    {
+      "exhibit_no": "3A",
+      "video_id": "iUszC7WwvMc",
+      "group_label": "Rooted Ep 2 Interview - Ranjini Haridas & Abhijith Karma",
+      "hash": "43a3f015a90783877f5cb1646912e4cc7f7cff991ae94a2f373e242f85ecc3c1",
+      "rel_path": "20260424_iUszC7WwvMc_Ranjini Haridas/iUszC7WwvMc_Rooted Episode 2  \uff5c Ranjini Haridas & Abhijith Karma \uff5c What If Medicine Isn\u2019t .f401.mp4",
+      "size_bytes": 939551165
+    },
+    {
+      "exhibit_no": "3B",
+      "video_id": "iUszC7WwvMc",
+      "group_label": "Rooted Ep 2 Interview - Ranjini Haridas & Abhijith Karma",
+      "hash": "3c4bed6b079d15bf21bb5cc40f740a78933b59f37f0dc9d05777795e60339cbd",
+      "rel_path": "20260424_iUszC7WwvMc_Ranjini Haridas/iUszC7WwvMc_Rooted Episode 2  \uff5c Ranjini Haridas & Abhijith Karma \uff5c What If Medicine Isn\u2019t .mp4",
+      "size_bytes": 1009257393
+    },
+    {
+      "exhibit_no": "3C",
+      "video_id": "iUszC7WwvMc",
+      "group_label": "Rooted Ep 2 Interview - Ranjini Haridas & Abhijith Karma",
+      "hash": "1191accb9170796a0b6b887e8275cfec6c14d35374ef82d4057c2f048d43bb02",
+      "rel_path": "20260424_iUszC7WwvMc_Ranjini Haridas/iUszC7WwvMc_Rooted Episode 2  \uff5c Ranjini Haridas & Abhijith Karma \uff5c What If Medicine Isn\u2019t .info.json",
+      "size_bytes": 622762
+    },
+    {
+      "exhibit_no": "3D",
+      "video_id": "iUszC7WwvMc",
+      "group_label": "Rooted Ep 2 Interview - Ranjini Haridas & Abhijith Karma",
+      "hash": "499535bca4ff01d232aaab8130dd7b8e0eb3fe3340a92a059acccacf7adfe467",
+      "rel_path": "20260424_iUszC7WwvMc_Ranjini Haridas/iUszC7WwvMc_Rooted Episode 2  \uff5c Ranjini Haridas & Abhijith Karma \uff5c What If Medicine Isn\u2019t .description",
+      "size_bytes": 666
+    },
+    {
+      "exhibit_no": "3E",
+      "video_id": "iUszC7WwvMc",
+      "group_label": "Rooted Ep 2 Interview - Ranjini Haridas & Abhijith Karma",
+      "hash": "8e491cecd1b1cbc309f7ba08c292a33d89c4675e3747b5872a199cbbcc195311",
+      "rel_path": "20260424_iUszC7WwvMc_Ranjini Haridas/iUszC7WwvMc_Rooted Episode 2  \uff5c Ranjini Haridas & Abhijith Karma \uff5c What If Medicine Isn\u2019t .ml-orig.srt",
+      "size_bytes": 780616
+    },
+    {
+      "exhibit_no": "3F",
+      "video_id": "iUszC7WwvMc",
+      "group_label": "Rooted Ep 2 Interview - Ranjini Haridas & Abhijith Karma",
+      "hash": "8e491cecd1b1cbc309f7ba08c292a33d89c4675e3747b5872a199cbbcc195311",
+      "rel_path": "20260424_iUszC7WwvMc_Ranjini Haridas/iUszC7WwvMc_Rooted Episode 2  \uff5c Ranjini Haridas & Abhijith Karma \uff5c What If Medicine Isn\u2019t .ml.srt",
+      "size_bytes": 780616
+    },
+    {
+      "exhibit_no": "3G",
+      "video_id": "iUszC7WwvMc",
+      "group_label": "Rooted Ep 2 Interview - Ranjini Haridas & Abhijith Karma",
+      "hash": "d09ade85372516d33c89805f1569ac771fcb80c940fa9b7a1cd8e2a50562b2a7",
+      "rel_path": "20260424_iUszC7WwvMc_Ranjini Haridas/iUszC7WwvMc_Rooted Episode 2  \uff5c Ranjini Haridas & Abhijith Karma \uff5c What If Medicine Isn\u2019t .ml-orig.vtt",
+      "size_bytes": 1019345
+    },
+    {
+      "exhibit_no": "3H",
+      "video_id": "iUszC7WwvMc",
+      "group_label": "Rooted Ep 2 Interview - Ranjini Haridas & Abhijith Karma",
+      "hash": "d09ade85372516d33c89805f1569ac771fcb80c940fa9b7a1cd8e2a50562b2a7",
+      "rel_path": "20260424_iUszC7WwvMc_Ranjini Haridas/iUszC7WwvMc_Rooted Episode 2  \uff5c Ranjini Haridas & Abhijith Karma \uff5c What If Medicine Isn\u2019t .ml.vtt",
+      "size_bytes": 1019345
+    },
+    {
+      "exhibit_no": "3I",
+      "video_id": "iUszC7WwvMc",
+      "group_label": "Rooted Ep 2 Interview - Ranjini Haridas & Abhijith Karma",
+      "hash": "e01f79fd48072b797e1c229bea83e2c8eeef727de0ab29ddc8c53c8c2fd1c634",
+      "rel_path": "20260424_iUszC7WwvMc_Ranjini Haridas/iUszC7WwvMc_Rooted Episode 2  \uff5c Ranjini Haridas & Abhijith Karma \uff5c What If Medicine Isn\u2019t .f140.m4a",
+      "size_bytes": 69128651
+    },
+    {
+      "exhibit_no": "3J",
+      "video_id": "iUszC7WwvMc",
+      "group_label": "Rooted Ep 2 Interview - Ranjini Haridas & Abhijith Karma",
+      "hash": "c2884f7d1e337438dc00e3938bca3d5b3311fcdeb9bd90cd4f157750f194c969",
+      "rel_path": "20260424_iUszC7WwvMc_Ranjini Haridas/iUszC7WwvMc_Rooted Episode 2  \uff5c Ranjini Haridas & Abhijith Karma \uff5c What If Medicine Isn\u2019t .webp",
+      "size_bytes": 73052
+    },
+    {
+      "exhibit_no": "4A",
+      "video_id": "kkdjDGOC2QE",
+      "group_label": "Where Heritage Finds a New Expression (sreemoolavasam)",
+      "hash": "cb5170f61e792c12e51b1b6d475d22cb99922d080d14e6d15da732f1fad9636c",
+      "rel_path": "20261001_kkdjDGOC2QE_sreemoolavasam/kkdjDGOC2QE_Where heritage finds a new expression in wellness..f401.mp4",
+      "size_bytes": 82424798
+    },
+    {
+      "exhibit_no": "4B",
+      "video_id": "kkdjDGOC2QE",
+      "group_label": "Where Heritage Finds a New Expression (sreemoolavasam)",
+      "hash": "47cf5fa20e393bc2cbb3a8e9a2a25cb9c2bc5aa3bac2e9d130488f3f27399a07",
+      "rel_path": "20261001_kkdjDGOC2QE_sreemoolavasam/kkdjDGOC2QE_Where heritage finds a new expression in wellness..mp4",
+      "size_bytes": 83860055
+    },
+    {
+      "exhibit_no": "4C",
+      "video_id": "kkdjDGOC2QE",
+      "group_label": "Where Heritage Finds a New Expression (sreemoolavasam)",
+      "hash": "508a7e0d9bfe7080830665bd24b30f615002f0f4d7381b47d6611d70781d64f2",
+      "rel_path": "20261001_kkdjDGOC2QE_sreemoolavasam/kkdjDGOC2QE_Where heritage finds a new expression in wellness..info.json",
+      "size_bytes": 609451
+    },
+    {
+      "exhibit_no": "4D",
+      "video_id": "kkdjDGOC2QE",
+      "group_label": "Where Heritage Finds a New Expression (sreemoolavasam)",
+      "hash": "adc01cdcc4047af2be2adf6d32a149a718199c0b22b812a3c6ecf4e41b46a419",
+      "rel_path": "20261001_kkdjDGOC2QE_sreemoolavasam/kkdjDGOC2QE_Where heritage finds a new expression in wellness..description",
+      "size_bytes": 601
+    },
+    {
+      "exhibit_no": "4E",
+      "video_id": "kkdjDGOC2QE",
+      "group_label": "Where Heritage Finds a New Expression (sreemoolavasam)",
+      "hash": "0a55220291d8791cacf07c683992304928109939b310e282d9f474e9d865425c",
+      "rel_path": "20261001_kkdjDGOC2QE_sreemoolavasam/kkdjDGOC2QE_Where heritage finds a new expression in wellness..ml-orig.srt",
+      "size_bytes": 12746
+    },
+    {
+      "exhibit_no": "4F",
+      "video_id": "kkdjDGOC2QE",
+      "group_label": "Where Heritage Finds a New Expression (sreemoolavasam)",
+      "hash": "0a55220291d8791cacf07c683992304928109939b310e282d9f474e9d865425c",
+      "rel_path": "20261001_kkdjDGOC2QE_sreemoolavasam/kkdjDGOC2QE_Where heritage finds a new expression in wellness..ml.srt",
+      "size_bytes": 12746
+    },
+    {
+      "exhibit_no": "4G",
+      "video_id": "kkdjDGOC2QE",
+      "group_label": "Where Heritage Finds a New Expression (sreemoolavasam)",
+      "hash": "8a97da60057d1760e068f1a44a243a7819d335c9eedc27ccaf81999d378334b9",
+      "rel_path": "20261001_kkdjDGOC2QE_sreemoolavasam/kkdjDGOC2QE_Where heritage finds a new expression in wellness..ml-orig.vtt",
+      "size_bytes": 17118
+    },
+    {
+      "exhibit_no": "4H",
+      "video_id": "kkdjDGOC2QE",
+      "group_label": "Where Heritage Finds a New Expression (sreemoolavasam)",
+      "hash": "8a97da60057d1760e068f1a44a243a7819d335c9eedc27ccaf81999d378334b9",
+      "rel_path": "20261001_kkdjDGOC2QE_sreemoolavasam/kkdjDGOC2QE_Where heritage finds a new expression in wellness..ml.vtt",
+      "size_bytes": 17118
+    },
+    {
+      "exhibit_no": "4I",
+      "video_id": "kkdjDGOC2QE",
+      "group_label": "Where Heritage Finds a New Expression (sreemoolavasam)",
+      "hash": "039e64cc86286876576251ff343d99695792eed1be6ac70f6a351b1b30141ec7",
+      "rel_path": "20261001_kkdjDGOC2QE_sreemoolavasam/kkdjDGOC2QE_Where heritage finds a new expression in wellness..f140.m4a",
+      "size_bytes": 1419384
+    },
+    {
+      "exhibit_no": "4J",
+      "video_id": "kkdjDGOC2QE",
+      "group_label": "Where Heritage Finds a New Expression (sreemoolavasam)",
+      "hash": "2dfb873ac91b4a2df8223e9e1a295a1178cb7f6d109bed2a1ba641ff34f349b0",
+      "rel_path": "20261001_kkdjDGOC2QE_sreemoolavasam/kkdjDGOC2QE_Where heritage finds a new expression in wellness..webp",
+      "size_bytes": 29136
+    },
+    {
+      "exhibit_no": "5A",
+      "video_id": "sAR6KJrYgTk",
+      "group_label": "A Forgotten Legacy Restored Promo (sreemoolavasam)",
+      "hash": "50b2bb88fcc5280f0b56129101f8b58a0001a8377831edefe69e6c134021f781",
+      "rel_path": "20260715_sAR6KJrYgTk_sreemoolavasam/sAR6KJrYgTk_A Forgotten Legacy Restored \uff5c Heritage Ayurveda Wellness at Sreemoolavasam, Kera.f787.mp4",
+      "size_bytes": 1536535
+    },
+    {
+      "exhibit_no": "5B",
+      "video_id": "sAR6KJrYgTk",
+      "group_label": "A Forgotten Legacy Restored Promo (sreemoolavasam)",
+      "hash": "6c4e535489ba4347b7726854d6a3a6c596a7e21cdbd07af12e92fa2ef7445530",
+      "rel_path": "20260715_sAR6KJrYgTk_sreemoolavasam/sAR6KJrYgTk_A Forgotten Legacy Restored \uff5c Heritage Ayurveda Wellness at Sreemoolavasam, Kera.mp4",
+      "size_bytes": 2312077
+    },
+    {
+      "exhibit_no": "5C",
+      "video_id": "sAR6KJrYgTk",
+      "group_label": "A Forgotten Legacy Restored Promo (sreemoolavasam)",
+      "hash": "364d33c9001f89666495ee1d99b362dba7e40886e0c0ebe15e66ce26da413ca7",
+      "rel_path": "20260715_sAR6KJrYgTk_sreemoolavasam/sAR6KJrYgTk_A Forgotten Legacy Restored \uff5c Heritage Ayurveda Wellness at Sreemoolavasam, Kera.info.json",
+      "size_bytes": 80167
+    },
+    {
+      "exhibit_no": "5D",
+      "video_id": "sAR6KJrYgTk",
+      "group_label": "A Forgotten Legacy Restored Promo (sreemoolavasam)",
+      "hash": "d544b7a7d999c9bc9a5cb8b9aa4d23c2c33fb8e93fdc32c84d68204ae891b5eb",
+      "rel_path": "20260715_sAR6KJrYgTk_sreemoolavasam/sAR6KJrYgTk_A Forgotten Legacy Restored \uff5c Heritage Ayurveda Wellness at Sreemoolavasam, Kera.description",
+      "size_bytes": 830
+    },
+    {
+      "exhibit_no": "5E",
+      "video_id": "sAR6KJrYgTk",
+      "group_label": "A Forgotten Legacy Restored Promo (sreemoolavasam)",
+      "hash": "aef3575c4e2e9ed9108e2a591fd94c8e0d090711a19439619c1b702294dd27ef",
+      "rel_path": "20260715_sAR6KJrYgTk_sreemoolavasam/sAR6KJrYgTk_A Forgotten Legacy Restored \uff5c Heritage Ayurveda Wellness at Sreemoolavasam, Kera.f140.m4a",
+      "size_bytes": 759457
+    },
+    {
+      "exhibit_no": "5F",
+      "video_id": "sAR6KJrYgTk",
+      "group_label": "A Forgotten Legacy Restored Promo (sreemoolavasam)",
+      "hash": "1978a902b709ac0a82ebfb9fa3ca454da8693368eaafeae04f2ae5745c439c3d",
+      "rel_path": "20260715_sAR6KJrYgTk_sreemoolavasam/sAR6KJrYgTk_A Forgotten Legacy Restored \uff5c Heritage Ayurveda Wellness at Sreemoolavasam, Kera.webp",
+      "size_bytes": 28276
+    },
+    {
+      "exhibit_no": "6A",
+      "video_id": "UCyP7mJHMGQ",
+      "group_label": "Heritage, Wisdom & Wellness Guru Cut (sreemoolavasam)",
+      "hash": "ccb1d485d945dac274d657a8c9db0959ed0e02668f7ddb063cea7ad980b3c2b4",
+      "rel_path": "20261001_UCyP7mJHMGQ_sreemoolavasam/UCyP7mJHMGQ_A conversation where heritage, wisdom and wellness come together..f401.mp4",
+      "size_bytes": 101310022
+    },
+    {
+      "exhibit_no": "6B",
+      "video_id": "UCyP7mJHMGQ",
+      "group_label": "Heritage, Wisdom & Wellness Guru Cut (sreemoolavasam)",
+      "hash": "9c5f0991a9da829f67fb0c613bdc7824dc1698c5d2861a386db924706a23aa22",
+      "rel_path": "20261001_UCyP7mJHMGQ_sreemoolavasam/UCyP7mJHMGQ_A conversation where heritage, wisdom and wellness come together..mp4",
+      "size_bytes": 102770711
+    },
+    {
+      "exhibit_no": "6C",
+      "video_id": "UCyP7mJHMGQ",
+      "group_label": "Heritage, Wisdom & Wellness Guru Cut (sreemoolavasam)",
+      "hash": "fbe99ae17b9723a8e46fcb275d982a06e9fd52770cbec8d8a2c5a67e7cb87861",
+      "rel_path": "20261001_UCyP7mJHMGQ_sreemoolavasam/UCyP7mJHMGQ_A conversation where heritage, wisdom and wellness come together..info.json",
+      "size_bytes": 598314
+    },
+    {
+      "exhibit_no": "6D",
+      "video_id": "UCyP7mJHMGQ",
+      "group_label": "Heritage, Wisdom & Wellness Guru Cut (sreemoolavasam)",
+      "hash": "6aa5eb0532a3b28646e6fd8700a3b073ba40288cf45b8e19a7cfe4214435bd49",
+      "rel_path": "20261001_UCyP7mJHMGQ_sreemoolavasam/UCyP7mJHMGQ_A conversation where heritage, wisdom and wellness come together..description",
+      "size_bytes": 593
+    },
+    {
+      "exhibit_no": "6E",
+      "video_id": "UCyP7mJHMGQ",
+      "group_label": "Heritage, Wisdom & Wellness Guru Cut (sreemoolavasam)",
+      "hash": "0b4573f501f97b2ac03601c6ba5b44bc3e74a1726d6f68cb8246e45abe82f0fd",
+      "rel_path": "20261001_UCyP7mJHMGQ_sreemoolavasam/UCyP7mJHMGQ_A conversation where heritage, wisdom and wellness come together..ml-orig.srt",
+      "size_bytes": 14346
+    },
+    {
+      "exhibit_no": "6F",
+      "video_id": "UCyP7mJHMGQ",
+      "group_label": "Heritage, Wisdom & Wellness Guru Cut (sreemoolavasam)",
+      "hash": "0b4573f501f97b2ac03601c6ba5b44bc3e74a1726d6f68cb8246e45abe82f0fd",
+      "rel_path": "20261001_UCyP7mJHMGQ_sreemoolavasam/UCyP7mJHMGQ_A conversation where heritage, wisdom and wellness come together..ml.srt",
+      "size_bytes": 14346
+    },
+    {
+      "exhibit_no": "6G",
+      "video_id": "UCyP7mJHMGQ",
+      "group_label": "Heritage, Wisdom & Wellness Guru Cut (sreemoolavasam)",
+      "hash": "2f2c2c33b9157dd4c3002bd73e66b21550248ea5cfbe90452d552f26a8772cbf",
+      "rel_path": "20261001_UCyP7mJHMGQ_sreemoolavasam/UCyP7mJHMGQ_A conversation where heritage, wisdom and wellness come together..ml-orig.vtt",
+      "size_bytes": 18885
+    },
+    {
+      "exhibit_no": "6H",
+      "video_id": "UCyP7mJHMGQ",
+      "group_label": "Heritage, Wisdom & Wellness Guru Cut (sreemoolavasam)",
+      "hash": "2f2c2c33b9157dd4c3002bd73e66b21550248ea5cfbe90452d552f26a8772cbf",
+      "rel_path": "20261001_UCyP7mJHMGQ_sreemoolavasam/UCyP7mJHMGQ_A conversation where heritage, wisdom and wellness come together..ml.vtt",
+      "size_bytes": 18885
+    },
+    {
+      "exhibit_no": "6I",
+      "video_id": "UCyP7mJHMGQ",
+      "group_label": "Heritage, Wisdom & Wellness Guru Cut (sreemoolavasam)",
+      "hash": "9b58f795359f66d27b8d4a45ff1353cf2ad82ac1ef3be789a290f74e46d913a9",
+      "rel_path": "20261001_UCyP7mJHMGQ_sreemoolavasam/UCyP7mJHMGQ_A conversation where heritage, wisdom and wellness come together..f140.m4a",
+      "size_bytes": 1444544
+    },
+    {
+      "exhibit_no": "6J",
+      "video_id": "UCyP7mJHMGQ",
+      "group_label": "Heritage, Wisdom & Wellness Guru Cut (sreemoolavasam)",
+      "hash": "d2037de109f2e77b217fd13eec3155d07017310334315055d4b0388d55309e45",
+      "rel_path": "20261001_UCyP7mJHMGQ_sreemoolavasam/UCyP7mJHMGQ_A conversation where heritage, wisdom and wellness come together..webp",
+      "size_bytes": 42010
+    },
+    {
+      "exhibit_no": "7A",
+      "video_id": "ACLJqqbSFfw",
+      "group_label": "Originals Interview - '8 Months Old' Admission",
+      "hash": "583e329b1a89128380adae928041a482b86937ce8082eb24f036cf46d511efef",
+      "rel_path": "20261221_ACLJqqbSFfw_Originals/ACLJqqbSFfw_\u0d24\u0d3e\u0d30\u0d7b \u0d2a\u0d42\u0d7c\u0d23\u0d4d\u0d23\u0d2e\u0d3e\u0d2f\u0d3f \u0d2e\u0d3e\u0d31\u0d4d\u0d31\u0d3e\u0d7b \u0d15\u0d34\u0d3f\u0d2f.f401.mp4",
+      "size_bytes": 1362038410
+    },
+    {
+      "exhibit_no": "7B",
+      "video_id": "ACLJqqbSFfw",
+      "group_label": "Originals Interview - '8 Months Old' Admission",
+      "hash": "835db38123b044d6400893cb1527e15aa8fe746f3101f96cd51741ef28099913",
+      "rel_path": "20261221_ACLJqqbSFfw_Originals/ACLJqqbSFfw_\u0d24\u0d3e\u0d30\u0d7b \u0d2a\u0d42\u0d7c\u0d23\u0d4d\u0d23\u0d2e\u0d3e\u0d2f\u0d3f \u0d2e\u0d3e\u0d31\u0d4d\u0d31\u0d3e\u0d7b \u0d15\u0d34\u0d3f\u0d2f.mp4",
+      "size_bytes": 1411954443
+    },
+    {
+      "exhibit_no": "7C",
+      "video_id": "ACLJqqbSFfw",
+      "group_label": "Originals Interview - '8 Months Old' Admission",
+      "hash": "bd102e8bb26b3dea6ba897bc9c9d7c23c189ab82f150922f4085fa9b64fc3e2c",
+      "rel_path": "20261221_ACLJqqbSFfw_Originals/ACLJqqbSFfw_\u0d24\u0d3e\u0d30\u0d7b \u0d2a\u0d42\u0d7c\u0d23\u0d4d\u0d23\u0d2e\u0d3e\u0d2f\u0d3f \u0d2e\u0d3e\u0d31\u0d4d\u0d31\u0d3e\u0d7b \u0d15\u0d34\u0d3f\u0d2f.info.json",
+      "size_bytes": 632938
+    },
+    {
+      "exhibit_no": "7D",
+      "video_id": "ACLJqqbSFfw",
+      "group_label": "Originals Interview - '8 Months Old' Admission",
+      "hash": "ba0789cf8d547b0fa88a8ce84f96ed9aa0140c046afccf77969dc5066fc6d5d7",
+      "rel_path": "20261221_ACLJqqbSFfw_Originals/ACLJqqbSFfw_\u0d24\u0d3e\u0d30\u0d7b \u0d2a\u0d42\u0d7c\u0d23\u0d4d\u0d23\u0d2e\u0d3e\u0d2f\u0d3f \u0d2e\u0d3e\u0d31\u0d4d\u0d31\u0d3e\u0d7b \u0d15\u0d34\u0d3f\u0d2f.description",
+      "size_bytes": 1150
+    },
+    {
+      "exhibit_no": "7E",
+      "video_id": "ACLJqqbSFfw",
+      "group_label": "Originals Interview - '8 Months Old' Admission",
+      "hash": "dd1fd1a1889afb23b85caf220d6bbe4bbb4b0a501e9f570d9dfde1e9c35ec6c0",
+      "rel_path": "20261221_ACLJqqbSFfw_Originals/ACLJqqbSFfw_\u0d24\u0d3e\u0d30\u0d7b \u0d2a\u0d42\u0d7c\u0d23\u0d4d\u0d23\u0d2e\u0d3e\u0d2f\u0d3f \u0d2e\u0d3e\u0d31\u0d4d\u0d31\u0d3e\u0d7b \u0d15\u0d34\u0d3f\u0d2f.ml-orig.srt",
+      "size_bytes": 632656
+    },
+    {
+      "exhibit_no": "7F",
+      "video_id": "ACLJqqbSFfw",
+      "group_label": "Originals Interview - '8 Months Old' Admission",
+      "hash": "dd1fd1a1889afb23b85caf220d6bbe4bbb4b0a501e9f570d9dfde1e9c35ec6c0",
+      "rel_path": "20261221_ACLJqqbSFfw_Originals/ACLJqqbSFfw_\u0d24\u0d3e\u0d30\u0d7b \u0d2a\u0d42\u0d7c\u0d23\u0d4d\u0d23\u0d2e\u0d3e\u0d2f\u0d3f \u0d2e\u0d3e\u0d31\u0d4d\u0d31\u0d3e\u0d7b \u0d15\u0d34\u0d3f\u0d2f.ml.srt",
+      "size_bytes": 632656
+    },
+    {
+      "exhibit_no": "7G",
+      "video_id": "ACLJqqbSFfw",
+      "group_label": "Originals Interview - '8 Months Old' Admission",
+      "hash": "17c402af2706bbc7f0da8b6bb794e6f040babf39261b8ced30fb642346bd2f91",
+      "rel_path": "20261221_ACLJqqbSFfw_Originals/ACLJqqbSFfw_\u0d24\u0d3e\u0d30\u0d7b \u0d2a\u0d42\u0d7c\u0d23\u0d4d\u0d23\u0d2e\u0d3e\u0d2f\u0d3f \u0d2e\u0d3e\u0d31\u0d4d\u0d31\u0d3e\u0d7b \u0d15\u0d34\u0d3f\u0d2f.ml-orig.vtt",
+      "size_bytes": 822629
+    },
+    {
+      "exhibit_no": "7H",
+      "video_id": "ACLJqqbSFfw",
+      "group_label": "Originals Interview - '8 Months Old' Admission",
+      "hash": "17c402af2706bbc7f0da8b6bb794e6f040babf39261b8ced30fb642346bd2f91",
+      "rel_path": "20261221_ACLJqqbSFfw_Originals/ACLJqqbSFfw_\u0d24\u0d3e\u0d30\u0d7b \u0d2a\u0d42\u0d7c\u0d23\u0d4d\u0d23\u0d2e\u0d3e\u0d2f\u0d3f \u0d2e\u0d3e\u0d31\u0d4d\u0d31\u0d3e\u0d7b \u0d15\u0d34\u0d3f\u0d2f.ml.vtt",
+      "size_bytes": 822629
+    },
+    {
+      "exhibit_no": "7I",
+      "video_id": "ACLJqqbSFfw",
+      "group_label": "Originals Interview - '8 Months Old' Admission",
+      "hash": "447b129b8572c7b72f12fd8a258bca4ef0d311874ec9a19b354c87da9d704911",
+      "rel_path": "20261221_ACLJqqbSFfw_Originals/ACLJqqbSFfw_\u0d24\u0d3e\u0d30\u0d7b \u0d2a\u0d42\u0d7c\u0d23\u0d4d\u0d23\u0d2e\u0d3e\u0d2f\u0d3f \u0d2e\u0d3e\u0d31\u0d4d\u0d31\u0d3e\u0d7b \u0d15\u0d34\u0d3f\u0d2f.f140.m4a",
+      "size_bytes": 48879350
+    },
+    {
+      "exhibit_no": "7J",
+      "video_id": "ACLJqqbSFfw",
+      "group_label": "Originals Interview - '8 Months Old' Admission",
+      "hash": "c9bfc6a0c0cc81d138017c963daf5cc5991b4b6c3f20fd75ebeea065ff376bc4",
+      "rel_path": "20261221_ACLJqqbSFfw_Originals/ACLJqqbSFfw_\u0d24\u0d3e\u0d30\u0d7b \u0d2a\u0d42\u0d7c\u0d23\u0d4d\u0d23\u0d2e\u0d3e\u0d2f\u0d3f \u0d2e\u0d3e\u0d31\u0d4d\u0d31\u0d3e\u0d7b \u0d15\u0d34\u0d3f\u0d2f.webp",
+      "size_bytes": 108586
+    },
+    {
+      "exhibit_no": "8A",
+      "video_id": "5qPx_wB4OGk",
+      "group_label": "Sujith Bhakthan Podcast - March 2026 Baseline Admission",
+      "hash": "3e9d15085689a7a5a1cfcb8628f49a3daabc232b793a7d418b2721e0d9dda4a5",
+      "rel_path": "20260318_5qPx_wB4OGk_Sujith Bhakthan/5qPx_wB4OGk_4 \u0d35\u0d7c\u0d37\u0d02 \u0d15\u0d4a\u0d23\u0d4d\u0d1f\u0d4d \u0d1e\u0d19\u0d4d\u0d19\u0d7e 1 \u0d32\u0d15\u0d4d\u0d37\u0d02 \u0d15\u0d3f\u0d32\u0d4b.f401.mp4",
+      "size_bytes": 2125464110
+    },
+    {
+      "exhibit_no": "8B",
+      "video_id": "5qPx_wB4OGk",
+      "group_label": "Sujith Bhakthan Podcast - March 2026 Baseline Admission",
+      "hash": "00f566a9f04fcc020f4c0ff701e4a4e54a8a6ebdd7357f74322ccf4cadc7cf09",
+      "rel_path": "20260318_5qPx_wB4OGk_Sujith Bhakthan/5qPx_wB4OGk_4 \u0d35\u0d7c\u0d37\u0d02 \u0d15\u0d4a\u0d23\u0d4d\u0d1f\u0d4d \u0d1e\u0d19\u0d4d\u0d19\u0d7e 1 \u0d32\u0d15\u0d4d\u0d37\u0d02 \u0d15\u0d3f\u0d32\u0d4b.mp4",
+      "size_bytes": 2150188184
+    },
+    {
+      "exhibit_no": "8C",
+      "video_id": "5qPx_wB4OGk",
+      "group_label": "Sujith Bhakthan Podcast - March 2026 Baseline Admission",
+      "hash": "83222f1057376acfc09c06d993bc01567175033c832943da482870572be335aa",
+      "rel_path": "20260318_5qPx_wB4OGk_Sujith Bhakthan/5qPx_wB4OGk_4 \u0d35\u0d7c\u0d37\u0d02 \u0d15\u0d4a\u0d23\u0d4d\u0d1f\u0d4d \u0d1e\u0d19\u0d4d\u0d19\u0d7e 1 \u0d32\u0d15\u0d4d\u0d37\u0d02 \u0d15\u0d3f\u0d32\u0d4b.info.json",
+      "size_bytes": 612998
+    },
+    {
+      "exhibit_no": "8D",
+      "video_id": "5qPx_wB4OGk",
+      "group_label": "Sujith Bhakthan Podcast - March 2026 Baseline Admission",
+      "hash": "77664f56de9a0c19e90481bfa7748ca158a83b206bf410c017c5cda10b71ee1b",
+      "rel_path": "20260318_5qPx_wB4OGk_Sujith Bhakthan/5qPx_wB4OGk_4 \u0d35\u0d7c\u0d37\u0d02 \u0d15\u0d4a\u0d23\u0d4d\u0d1f\u0d4d \u0d1e\u0d19\u0d4d\u0d19\u0d7e 1 \u0d32\u0d15\u0d4d\u0d37\u0d02 \u0d15\u0d3f\u0d32\u0d4b.description",
+      "size_bytes": 3164
+    },
+    {
+      "exhibit_no": "8E",
+      "video_id": "5qPx_wB4OGk",
+      "group_label": "Sujith Bhakthan Podcast - March 2026 Baseline Admission",
+      "hash": "c61186a189128613a523507ea023bb2154a6ebd4adb720773d3a51d794db88de",
+      "rel_path": "20260318_5qPx_wB4OGk_Sujith Bhakthan/5qPx_wB4OGk_4 \u0d35\u0d7c\u0d37\u0d02 \u0d15\u0d4a\u0d23\u0d4d\u0d1f\u0d4d \u0d1e\u0d19\u0d4d\u0d19\u0d7e 1 \u0d32\u0d15\u0d4d\u0d37\u0d02 \u0d15\u0d3f\u0d32\u0d4b.ml-orig.srt",
+      "size_bytes": 292047
+    },
+    {
+      "exhibit_no": "8F",
+      "video_id": "5qPx_wB4OGk",
+      "group_label": "Sujith Bhakthan Podcast - March 2026 Baseline Admission",
+      "hash": "c61186a189128613a523507ea023bb2154a6ebd4adb720773d3a51d794db88de",
+      "rel_path": "20260318_5qPx_wB4OGk_Sujith Bhakthan/5qPx_wB4OGk_4 \u0d35\u0d7c\u0d37\u0d02 \u0d15\u0d4a\u0d23\u0d4d\u0d1f\u0d4d \u0d1e\u0d19\u0d4d\u0d19\u0d7e 1 \u0d32\u0d15\u0d4d\u0d37\u0d02 \u0d15\u0d3f\u0d32\u0d4b.ml.srt",
+      "size_bytes": 292047
+    },
+    {
+      "exhibit_no": "8G",
+      "video_id": "5qPx_wB4OGk",
+      "group_label": "Sujith Bhakthan Podcast - March 2026 Baseline Admission",
+      "hash": "e3966204856f543a8871267ab3807dfd1d24700aab4c4d953f4698df6a6ebc07",
+      "rel_path": "20260318_5qPx_wB4OGk_Sujith Bhakthan/5qPx_wB4OGk_4 \u0d35\u0d7c\u0d37\u0d02 \u0d15\u0d4a\u0d23\u0d4d\u0d1f\u0d4d \u0d1e\u0d19\u0d4d\u0d19\u0d7e 1 \u0d32\u0d15\u0d4d\u0d37\u0d02 \u0d15\u0d3f\u0d32\u0d4b.ml-orig.vtt",
+      "size_bytes": 381701
+    },
+    {
+      "exhibit_no": "8H",
+      "video_id": "5qPx_wB4OGk",
+      "group_label": "Sujith Bhakthan Podcast - March 2026 Baseline Admission",
+      "hash": "e3966204856f543a8871267ab3807dfd1d24700aab4c4d953f4698df6a6ebc07",
+      "rel_path": "20260318_5qPx_wB4OGk_Sujith Bhakthan/5qPx_wB4OGk_4 \u0d35\u0d7c\u0d37\u0d02 \u0d15\u0d4a\u0d23\u0d4d\u0d1f\u0d4d \u0d1e\u0d19\u0d4d\u0d19\u0d7e 1 \u0d32\u0d15\u0d4d\u0d37\u0d02 \u0d15\u0d3f\u0d32\u0d4b.ml.vtt",
+      "size_bytes": 381701
+    },
+    {
+      "exhibit_no": "8I",
+      "video_id": "5qPx_wB4OGk",
+      "group_label": "Sujith Bhakthan Podcast - March 2026 Baseline Admission",
+      "hash": "364ffce736506599ca1731d6abb7a157fcb2d7137754154b0144633ab3f8a5dd",
+      "rel_path": "20260318_5qPx_wB4OGk_Sujith Bhakthan/5qPx_wB4OGk_4 \u0d35\u0d7c\u0d37\u0d02 \u0d15\u0d4a\u0d23\u0d4d\u0d1f\u0d4d \u0d1e\u0d19\u0d4d\u0d19\u0d7e 1 \u0d32\u0d15\u0d4d\u0d37\u0d02 \u0d15\u0d3f\u0d32\u0d4b.f140.m4a",
+      "size_bytes": 24443481
+    },
+    {
+      "exhibit_no": "8J",
+      "video_id": "5qPx_wB4OGk",
+      "group_label": "Sujith Bhakthan Podcast - March 2026 Baseline Admission",
+      "hash": "ed8252362b71c98cf3b4f130183cad75d641e3c5b331754c11525369c2dfbb1e",
+      "rel_path": "20260318_5qPx_wB4OGk_Sujith Bhakthan/5qPx_wB4OGk_4 \u0d35\u0d7c\u0d37\u0d02 \u0d15\u0d4a\u0d23\u0d4d\u0d1f\u0d4d \u0d1e\u0d19\u0d4d\u0d19\u0d7e 1 \u0d32\u0d15\u0d4d\u0d37\u0d02 \u0d15\u0d3f\u0d32\u0d4b.webp",
+      "size_bytes": 124830
+    },
+    {
+      "exhibit_no": "9A",
+      "video_id": "Archive-Log",
+      "group_label": "Capture Log / URL List",
+      "hash": "1a43705caabbabfcba9e6422472621b114505b77fd92985f376c088ea576a6a4",
+      "rel_path": "download_session.log",
+      "size_bytes": 435671
+    },
+    {
+      "exhibit_no": "9B",
+      "video_id": "Archive-Log",
+      "group_label": "Capture Log / URL List",
+      "hash": "afd76a140a31a305838b0f4975fe7d4a79572ab21ec9bcc045b83bd25960a69f",
+      "rel_path": "urls.txt",
+      "size_bytes": 352
+    }
+  ]
+}
